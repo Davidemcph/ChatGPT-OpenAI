@@ -39,3 +39,9 @@ This repository is being used to stage source notes and the 2026 reference workb
 ## Current status (13 December 2026)
 
 Source discovery and coverage checks are underway. A full verified workbook is not yet complete. In particular, historical price coverage and a downloadable match-level source still need to be reconciled before final workbook production.
+
+
+5. **Official SuperCoach public API (candidate for the most complete historical pull)**
+   - Technical documentation: https://github.com/DanielTomaro13/sportsdata-mcp/blob/main/documentation/SuperCoach.md
+   - The documentation describes public, unauthenticated 2026 AFL endpoints for player-season summaries, per-round player scores and position eligibility. Its example flow requests each round separately with the `player_match_stats` embed.
+   - The endpoint is documented, but direct retrieval through the available web interface returned an access error. It has not yet been independently queried or validated in this run.
